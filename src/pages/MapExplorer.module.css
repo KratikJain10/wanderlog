@@ -1,0 +1,37 @@
+.page { height: calc(100dvh - var(--nav-height) - 64px); display: flex; flex-direction: column; margin: -32px -24px; }
+
+.header { padding: 20px 24px 12px; }
+.header h1 { font-size: 1.4rem; margin-bottom: 2px; }
+.header p { font-size: 0.8rem; color: var(--text-tertiary); }
+
+.mapWrapper { flex: 1; position: relative; }
+
+.map { width: 100%; height: 100%; }
+
+.customMarker { background: none !important; border: none !important; }
+
+.popup {
+  display: flex; flex-direction: column; gap: 4px; min-width: 160px;
+  font-family: var(--font-body); color: var(--text-primary);
+}
+.popup strong { font-size: 0.9rem; }
+.popup span { font-size: 0.75rem; color: var(--text-secondary); display: flex; align-items: center; gap: 4px; }
+.popup button {
+  margin-top: 8px; padding: 6px 12px; background: var(--gradient-sunset);
+  color: var(--text-inverse); font-size: 0.75rem; font-weight: 600;
+  border-radius: var(--radius-md); border: none; cursor: pointer;
+}
+
+.emptyOverlay {
+  position: absolute; inset: 0; display: flex; flex-direction: column;
+  align-items: center; justify-content: center; gap: 12px;
+  background: rgba(13,11,14,0.6); backdrop-filter: blur(4px);
+  color: var(--text-tertiary); text-align: center; z-index: 500;
+  pointer-events: none;
+}
+.emptyOverlay p { max-width: 320px; font-size: 0.85rem; }
+
+@media (max-width: 768px) {
+  .page { margin: -24px -16px; height: calc(100dvh - var(--nav-height) - 128px); }
+  .header { padding: 16px; }
+}

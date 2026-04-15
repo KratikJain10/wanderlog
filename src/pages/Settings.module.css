@@ -1,0 +1,89 @@
+.page { max-width: 720px; }
+
+.header { margin-bottom: 32px; }
+.header h1 { font-size: 1.8rem; }
+.header p { font-size: 0.85rem; color: var(--text-secondary); margin-top: 4px; }
+
+.section {
+  background: var(--bg-raised); border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-xl); padding: 24px; margin-bottom: 20px;
+}
+
+.sectionTitle {
+  font-size: 1rem; font-weight: 600; margin-bottom: 20px;
+  display: flex; align-items: center; gap: 10px; color: var(--text-primary);
+}
+
+.row {
+  display: flex; align-items: center; justify-content: space-between;
+  padding: 16px 0; border-bottom: 1px solid var(--border-subtle); gap: 16px;
+}
+.row:last-child { border-bottom: none; }
+
+.rowLabel { font-size: 0.9rem; font-weight: 600; }
+.rowDesc { font-size: 0.8rem; color: var(--text-tertiary); margin-top: 2px; line-height: 1.4; }
+
+.badge {
+  display: flex; align-items: center; gap: 6px; padding: 6px 12px;
+  background: var(--tertiary-dim); color: var(--tertiary-light);
+  border-radius: 99px; font-size: 0.75rem; font-weight: 500; white-space: nowrap;
+}
+
+.btnSecondary {
+  display: flex; align-items: center; gap: 8px; padding: 8px 18px;
+  background: var(--glass-bg); border: 1px solid var(--border-default); color: var(--text-primary);
+  font-weight: 500; font-size: 0.82rem; border-radius: var(--radius-md);
+  transition: all 0.15s; white-space: nowrap;
+}
+.btnSecondary:hover { background: var(--glass-bg-hover); }
+
+.btnDanger {
+  display: flex; align-items: center; gap: 8px; padding: 8px 18px;
+  background: var(--secondary-dim); border: 1px solid rgba(192,94,60,0.2); color: var(--secondary-light);
+  font-weight: 500; font-size: 0.82rem; border-radius: var(--radius-md);
+  transition: all 0.15s; white-space: nowrap;
+}
+.btnDanger:hover { background: var(--danger); color: white; }
+
+.btnPrimary {
+  display: flex; align-items: center; gap: 8px; padding: 12px 28px;
+  background: var(--gradient-sunset); color: var(--text-inverse);
+  font-weight: 600; font-size: 0.9rem; border-radius: var(--radius-lg);
+  transition: all 0.2s; box-shadow: 0 0 20px rgba(232,168,56,0.15); white-space: nowrap;
+}
+.btnPrimary:hover { transform: translateY(-1px); box-shadow: 0 0 28px rgba(232,168,56,0.25); }
+
+.btnGhost {
+  padding: 10px 20px; color: var(--text-secondary); font-weight: 500; font-size: 0.85rem;
+  border-radius: var(--radius-md); transition: all 0.15s;
+}
+.btnGhost:hover { background: var(--glass-bg); color: var(--text-primary); }
+
+/* Upgrade */
+.upgradeBanner {
+  background: rgba(232,168,56,0.05); border: 1px solid rgba(232,168,56,0.15);
+  border-radius: var(--radius-xl); padding: 28px; display: flex;
+  align-items: center; justify-content: space-between; gap: 20px;
+}
+.upgradeBanner h3 { font-size: 1.1rem; margin-bottom: 4px; }
+.upgradeBanner p { font-size: 0.85rem; color: var(--text-secondary); }
+
+/* Modal */
+.modalBackdrop {
+  position: fixed; inset: 0; background: rgba(0,0,0,0.6);
+  backdrop-filter: blur(8px); z-index: 400;
+  display: flex; align-items: center; justify-content: center; padding: 24px;
+}
+.modal {
+  background: var(--bg-raised); border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-2xl); padding: 32px; max-width: 400px; width: 100%;
+  box-shadow: var(--shadow-xl); text-align: center;
+}
+.modal h3 { font-size: 1.2rem; margin-top: 16px; margin-bottom: 8px; }
+.modal p { font-size: 0.85rem; color: var(--text-secondary); margin-bottom: 24px; line-height: 1.5; }
+.modalActions { display: flex; justify-content: center; gap: 12px; }
+
+@media (max-width: 640px) {
+  .row { flex-direction: column; align-items: flex-start; }
+  .upgradeBanner { flex-direction: column; text-align: center; }
+}
